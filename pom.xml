@@ -270,6 +270,26 @@
                 <artifactId>raven-webclient-starter</artifactId>
                 <version>${raven-components.version}</version>
             </dependency>
+            <dependency>
+                <groupId>org.raven.components</groupId>
+                <artifactId>raven-agent-skill-api</artifactId>
+                <version>${raven-components.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.raven.components</groupId>
+                <artifactId>raven-agent-skill-impl</artifactId>
+                <version>${raven-components.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.raven.components</groupId>
+                <artifactId>raven-agent-skill-autoconfigure</artifactId>
+                <version>${raven-components.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.raven.components</groupId>
+                <artifactId>raven-agent-skill-starter</artifactId>
+                <version>${raven-components.version}</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 </project>
